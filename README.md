@@ -1,5 +1,8 @@
 # codepulse · 给代码做一次全身体检
 
+> 🌐 English: [README_EN.md](./README_EN.md)
+
+
 > 一个命令，21 个维度，一张表看完。零依赖、纯本地、离线可用。
 
 [![node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
