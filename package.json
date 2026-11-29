@@ -7,7 +7,9 @@
   },
   "main": "cli.js",
   "scripts": {
-    "test": "node --test test/*.test.js",
+    "test": "node --test test/*.test.js && node scripts/run-engine-tests.js",
+    "test:self": "node --test test/*.test.js",
+    "test:engines": "node scripts/run-engine-tests.js",
     "smoke": "node cli.js . --quiet"
   },
   "keywords": [

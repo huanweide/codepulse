@@ -98,11 +98,15 @@ npx codepulse . --json > report.json
 ## 开发
 
 ```bash
-npm test        # 6 项门禁测试（含全仓真扫）
-npm run smoke   # 冒烟
+npm test              # 自身门禁测试 + 21 引擎测试（统一入口）
+npm run test:self     # 只跑 codepulse 自身测试
+npm run test:engines  # 只跑内嵌引擎测试
+npm run smoke         # 冒烟
 ```
 
-`test/` 里锁死了四条判据：21 轴不遗漏、三种分数来源都能读到、`?` 不冒充通过、总分不把 `?` 当 0。
+`test/` 里锁死了六条判据：21 轴不遗漏、三种分数来源都能读到、`?` 不冒充通过、总分不把 `?` 当 0、**npm test 必须调用引擎测试**、**引擎测试 runner 必须存在**。后两条是补上的——早先 `npm test` 只跑自身 6 项，README 声称的"引擎各经独立测试"从没被验证过，属于声明与行为分叉。
+
+`npm run test:engines` 会逐个跑内嵌引擎的测试：当前 **16 个引擎有测试并通过，5 个引擎未自带测试**（会明确标"跳过"，不伪装成通过）。
 
 ## License
 
