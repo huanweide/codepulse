@@ -1,5 +1,8 @@
 # codepulse — a full checkup for your code
 
+> 🌐 中文：[README.md](./README.md)
+
+
 > One command. 21 dimensions. One table. Zero dependencies, fully offline.
 
 ## 30-second start
