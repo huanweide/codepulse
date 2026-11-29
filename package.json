@@ -1,0 +1,19 @@
+{
+  "name": "codepulse",
+  "version": "1.0.0",
+  "description": "给代码做一次全身体检：一个命令，21 个维度，一张表看完，可进 CI。零依赖、纯本地、离线可用。",
+  "bin": {
+    "codepulse": "cli.js"
+  },
+  "main": "cli.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "smoke": "node cli.js . --quiet"
+  },
+  "keywords": [
+    "code-quality", "health-check", "cli", "static-analysis", "zero-dependency",
+    "ci", "lint", "security", "technical-debt", "offline", "Chinese"
+  ],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
